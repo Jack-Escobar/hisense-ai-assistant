@@ -1,0 +1,30 @@
+# Node.js / TypeScript / Vercel
+node_modules/
+.vercel/
+.next/
+dist/
+.env
+.env.*
+*.log
+
+# Android / Kotlin / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+.idea/
+*.iml
+captures/
+.cxx/
+.kotlin/
+
+# Temporary audio files
+*.m4a
+*.ogg
+*.wav
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
